@@ -1,23 +1,35 @@
-import java.util.Scanner; //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-        int n = scanner.nextInt();
-        int[] arr = new int[n];
-        for (int i = 0; i < n; i++) {
-            arr[i] = scanner.nextInt();
-        }5
-        for (int i = 0; i < n-1; i++) {
-            for (int j = 0; j < n-i-1; j++) {
-                if (arr[j]>arr[j+1]){
-                    int temp = arr[j];
-                    arr[j]=arr[j+1];
-                    arr[j+1]=temp;
-                }
-            }
-        }for (int i = 0; i < n; i++) {
-            System.out.print(arr[i] + " ");
-        }
+       Scanner scanner = new Scanner(System.in);
+       Pizza pizzaNursultan = new Pizza();
+       pizzaNursultan.setName("Peperoni");
+       pizzaNursultan.setPrice(2500);
+        pizzaNursultan.customer="Nursultan";
+        pizzaNursultan.payed=true;
+
+
+
+       System.out.println(pizzaNursultan.getName());
+       System.out.println(pizzaNursultan.getPrice());
+        System.out.println(pizzaNursultan.customer);
+        System.out.println(pizzaNursultan.payed);
+
+       System.out.println("===");
+
+       Pizza pizzaTilekshi= new Pizza("Ariva",3090,"Tilekshi",true);
+        System.out.println(pizzaTilekshi.getName());
+        System.out.println(pizzaTilekshi.getPrice());
+        System.out.println(pizzaTilekshi.customer);
+        System.out.println(pizzaTilekshi.payed);
+        pizzaTilekshi.toPrepare();
+        System.out.println("===");
+
+        Pizza pizzaNurali = new Pizza("4Cheese",2100,false);
+        System.out.println(pizzaNurali.getName());
+        System.out.println(pizzaNurali.getPrice());
+        System.out.println(pizzaNurali.customer);
+        System.out.println(pizzaNurali.payed);
     }
 }
