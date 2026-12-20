@@ -35,5 +35,43 @@ public class Main {
         System.out.println(student3.getSecondname());
         System.out.println(student3.getStudies());
         student3.IsStudent();
+        System.out.println("===");
+
+        Teacher teacher1 = new Teacher("John", "Smith", "SE-2601", "Calculus");
+        System.out.println(teacher1.getFullName());
+        System.out.println(teacher1.getDiscipline());
+        System.out.println(teacher1.getGroups());
+        teacher1.changeGroup("SE-2602");
+        System.out.println(teacher1.getGroups());
+
+        System.out.println("===");
+
+        Course course1 = new Course("Calculus", 5, 150000, true);
+        System.out.println(course1.getName());
+        System.out.println(course1.getCredits());
+        System.out.println(course1.getActive());
+        System.out.println(course1.getPricePerCredit());
+        System.out.println(course1.getPrice());
+        course1.changePrice(180000);
+        System.out.println(course1.getPrice());
+
+        System.out.println("===");
+
+        System.out.println("Enter GPA:");
+        student1.setGpa(scanner.nextDouble());
+        System.out.println(student1.getGpa());
+
+        student1.setGroup("SE-2601");
+        System.out.println(student1.getGroup());
+        student1.changeGroup("SE-2602");
+        System.out.println(student1.getGroup());
+
+        Student[] students = {student1, student2, student3};
+
+        for (int i = 0; i < students.length; i++) {
+            System.out.println(students[i].getFullName());
+        }
+
+        System.out.println(Student.getStudentCount());
     }
 }
