@@ -18,7 +18,6 @@ public class Student {
         this.secondname = secondname;
         this.studies = studies;
         this.group = group;
-        setGpa(gpa);
         studentCount++;
     }
 
@@ -28,7 +27,6 @@ public class Student {
         this.studies = studies;
         this.secondname = secondname;
         group = "unknown";
-        setGpa(gpa);
         studentCount++;
     }
 
