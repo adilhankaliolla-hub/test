@@ -16,7 +16,7 @@ public class Main {
         student1.IsStudent();
         System.out.println("===");
 
-        Student student2= new Student("Albert",147,"Einstein",false);
+        Student student2= new Student("Albert",147,"Einstein",false,"SE-0000");
         System.out.println(student2.getFirstname());
         System.out.println(student2.getSecondname());
         System.out.println(student2.getAge());
@@ -24,7 +24,7 @@ public class Main {
         student2.IsStudent();
         System.out.println("===");
 
-        Student student3 = new Student("Dilnaz",19,"Amanzholova",true);
+        Student student3 = new Student("Dilnaz",19,"Amanzholova",true,"SE-2608");
         System.out.println(student3.getFirstname());
         System.out.println(student3.getSecondname());
         System.out.println(student3.getAge());
