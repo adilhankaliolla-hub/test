@@ -18,27 +18,27 @@ public class Student {
         this.secondname = secondname;
         this.studies = studies;
         this.group = group;
+        setGpa(gpa);
         studentCount++;
     }
 
-    public Student(String name, int age,
-                   String secondname, boolean studies) {
+    public Student(String name, int age, String secondname, boolean studies) {
         this.firstname = name;
         this.age = age;
         this.studies = studies;
         this.secondname = secondname;
         group = "unknown";
+        setGpa(gpa);
         studentCount++;
     }
 
-    public Student(String firstname, String secondname,
-                   int age, boolean studies, String group, double gpa) {
+    public Student(String firstname, String secondname, int age, boolean studies, String group, double gpa) {
         this.firstname = firstname;
         this.secondname = secondname;
         this.age = age;
         this.studies = studies;
         this.group = group;
-        this.gpa = gpa;
+        setGpa(gpa);
         studentCount++;
     }
 

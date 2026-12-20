@@ -43,7 +43,6 @@ public class Main {
         System.out.println(teacher1.getGroups());
         teacher1.changeGroup("SE-2602");
         System.out.println(teacher1.getGroups());
-
         System.out.println("===");
 
         Course course1 = new Course("Calculus", 5, 150000, true);
@@ -54,7 +53,6 @@ public class Main {
         System.out.println(course1.getPrice());
         course1.changePrice(180000);
         System.out.println(course1.getPrice());
-
         System.out.println("===");
 
         System.out.println("Enter GPA:");
@@ -73,5 +71,26 @@ public class Main {
         }
 
         System.out.println(Student.getStudentCount());
+        Teacher teacher2 = new Teacher();
+        teacher2.setFirstname("Alan");
+        teacher2.setSecondname("Turing");
+        teacher2.setGroups("SE-2603");
+        teacher2.setDiscipline("ITP");
+        System.out.println(teacher2.getFirstname());
+        System.out.println(teacher2.getSecondname());
+        System.out.println(teacher2.getGroups());
+        System.out.println(teacher2.getDiscipline());
+
+        Course course2 = new Course();
+        course2.setName("Programming");
+        course2.setCredits(5);
+        course2.setPrice(120000);
+        course2.setActive(true);
+        System.out.println(course2.getName());
+        System.out.println(course2.getCredits());
+        System.out.println(course2.getPrice());
+        System.out.println(course2.getActive());
+
+
     }
 }
