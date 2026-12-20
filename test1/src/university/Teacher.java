@@ -1,3 +1,5 @@
+package university;
+
 public class Teacher {
     private String firstname;
     private String secondname;

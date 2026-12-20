@@ -1,3 +1,5 @@
+package university;
+
 public class Course {
     private String name;
     private int credits;
@@ -42,7 +44,19 @@ public class Course {
     public boolean getActive() {
         return this.active;
     }
-    
+    public double getPricePerCredit() {
+        if (credits > 0) {
+            return price / credits;
+        }
+        return 0;
+    }
+
+    public void changePrice(double newPrice) {
+        if (newPrice >= 0) {
+            this.price = newPrice;
+        }
+    }
+
 
 
 }

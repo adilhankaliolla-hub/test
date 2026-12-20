@@ -1,3 +1,5 @@
+package university;
+
 import java.util.Scanner;
 
 public class Main {
